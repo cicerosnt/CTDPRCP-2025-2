@@ -3,9 +3,9 @@
 
 #define MAX_ITENS 5
 
-int itens[MAX_ITENS]; // vai armazenar os valores
-int sequenceCode  = 0; // vai controlar a quantidade de itens cadastrados
-int lastCode = 0; // vai controlar o ultimo codigo utilizado
+int itens[MAX_ITENS]; 	// vai armazenar os valores
+int sequenceCode  = 0; 	// vai controlar a quantidade de itens cadastrados
+int lastCode = 0; 		// vai controlar o ultimo codigo utilizado
 
 struct Component{
 	int code;
